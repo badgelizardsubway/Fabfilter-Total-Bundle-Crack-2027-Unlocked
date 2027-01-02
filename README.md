@@ -18,7 +18,7 @@
 
 ## 🎧 About FabFilter Total Bundle
 
-FabFilter Total Bundle is a comprehensive collection of professional audio plugins designed for music production, mixing, mastering, and sound design.
+FabFilter Total Bundle is a comprehensive collection of professional audio plugins designed for music production, mixing, mastering, and sound design
 
 Featuring powerful equalizers, compressors, limiters, reverbs, delays, filters, and creative effects, the collection provides flexible tools for shaping and enhancing audio.
 
